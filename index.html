@@ -1,4 +1,71 @@
----
-layout: null
----
-{% include_relative docs/index.html %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aditya Uniyal — Portfolio</title>
+  <meta name="description" content="Aditya Uniyal’s portfolio, featuring Nether and Nether Chat.">
+  <meta name="theme-color" content="#1c1a19">
+  <link rel="canonical" href="https://alekady7.github.io/">
+  <link rel="icon" type="image/png" href="./assets/mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chivo:wght@400;500;600&amp;family=Gloock&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/site.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header wrap"><a class="brand" href="./" aria-label="Aditya Uniyal home"><span class="brand-mark" aria-hidden="true">au.</span><span>Aditya<br>Uniyal</span></a><nav aria-label="Main navigation"><a href="./#work">Work</a><a href="./#about">About</a></nav></header>
+  <main id="main" class="wrap">
+  <section class="hero" aria-labelledby="name">
+    <div class="hero-copy">
+      <p class="label hero-label">A personal portfolio</p>
+      <h1 id="name">Aditya<br>Uniyal<span>.</span></h1>
+      <p class="lede">I’m Aditya. This is where I keep the web projects I’ve put online.</p>
+      <a class="text-link" href="#work">See the work <span aria-hidden="true">↓</span></a>
+    </div>
+    <figure class="hero-art" aria-hidden="true">
+      <img src="./assets/field.webp" width="820" height="790" alt="" fetchpriority="high">
+    </figure>
+  </section>
+  <section id="work" class="work" aria-labelledby="work-title">
+    <h2 id="work-title">Selected work<span>.</span></h2>
+    <div class="project-grid">
+      <article class="project-card">
+        <a class="project-launch" href="https://nether-nether.duckdns.org/" aria-labelledby="nether-launch">
+          <div class="project-art">
+            <img src="./assets/nether.webp" width="960" height="540" alt="" loading="lazy">
+          </div>
+          <div class="project-content">
+            <p class="label">Web project</p>
+            <h3>Nether</h3>
+            <p>A web project under the Nether name, available at its own DuckDNS address.</p>
+            <span class="project-action" id="nether-launch">Open Nether <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="project-details" href="./projects/nether/" aria-label="Nether project details">Project details <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="project-card">
+        <a class="project-launch" href="https://nether-chatapp.vercel.app/" aria-labelledby="nether-chat-launch">
+          <div class="project-art">
+            <img src="./assets/chat.webp" width="960" height="540" alt="" loading="lazy">
+          </div>
+          <div class="project-content">
+            <p class="label">Chat application</p>
+            <h3>Nether Chat</h3>
+            <p>A chat application under the Nether name, deployed on Vercel.</p>
+            <span class="project-action" id="nether-chat-launch">Open Nether Chat <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="project-details" href="./projects/nether-chat/" aria-label="Nether Chat project details">Project details <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </section>
+  <section id="about" class="about" aria-labelledby="about-title">
+    <h2 id="about-title">About<span>.</span></h2>
+    <p>I’m Aditya Uniyal. I started this portfolio with Nether and Nether Chat, two web projects you can open and explore for yourself.</p>
+  </section>
+</main>
+  <footer class="site-footer wrap"><span>Aditya Uniyal</span><a href="./#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+</body>
+</html>
